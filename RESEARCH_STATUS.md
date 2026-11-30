@@ -12,6 +12,8 @@ Research led by Alessandro Pepe with AI-assisted programming and analysis.
 - Test 34: external ATLAS3D/Lelli 2017 evaluation completed. Mean score difference favors the variable-scale population model, but the paired galaxy bootstrap interval includes zero. External confirmation is inconclusive.
 - Tests 35–36: shape-only comparison and simulation-based external power analysis completed; neither external comparison conclusively favors dispersion.
 
+- Tests 37–38: prospective sample-size simulations and pooled-null calibration diagnostic; power estimates remain conditional on simulated ETG populations.
+
 ## Frozen protocol for Test 34
 - Fixed acceleration scale: 1.426202672924422e-10 m/s^2.
 - Variable model central scale: 1.2711044702127467e-10 m/s^2.
@@ -65,6 +67,22 @@ Test 36 compared the two frozen models at the same central a0, using 999 synthet
 | Shape only | -0.0065148112548083364 | 0.0449139568797123 | 0.447 | 5.0050% | 15.8158% |
 
 Conclusion: neither observed comparison reaches the prespecified 5% threshold. Under the assumed simulation model, an external sample of this size has low power; the non-significant result cannot exclude 0.20 dex dispersion. This does not imply that a physical dispersion exists. Power is conditional on the adopted likelihood, covariance, stellar mass prior and sample design.
+
+## Tests 37–38: prospective sample-size planning
+Test 37 resampled the simulated score distributions for the 16 ETGs to estimate power for larger independent synthetic populations. Null false-positive rates drifted below 5% as sample size increased. Test 38 reversed the roles of the two finite null simulation pools and then pooled them; the asymmetry supports a finite-pool calibration explanation but does not independently verify the null model.
+
+| Galaxy count | Absolute-velocity power (Test 37) | Shape power (Test 37) | Absolute-velocity power (Test 38, pooled) | Shape power (Test 38, pooled) | Pooled false positives, absolute/shape |
+|---:|---:|---:|---:|---:|---:|
+| 16 | 24.36% | 14.84% | 22.68% | 14.74% | 3.80% / 4.94% |
+| 32 | 35.26% | 19.60% | — | — | — |
+| 64 | 55.96% | 31.28% | — | — | — |
+| 96 | 69.22% | 39.22% | — | — | — |
+| 128 | 79.66% | 49.18% | 82.72% | 50.28% | 5.52% / 5.14% |
+| 192 | 91.64% | 59.74% | 94.46% | 62.56% | 5.24% / 4.78% |
+| 256 | 96.64% | 71.08% | 98.04% | 72.08% | 5.30% / 4.48% |
+| 512 | 99.96% | 93.26% | 99.98% | 93.36% | 5.02% / 4.00% |
+
+Each resampling run uses 5,000 synthetic population means per scenario; seeds 2037 and 2038. At 512 galaxies the absolute-velocity cross-pool false-positive rates were 1.5% and 13.0%, versus 5.02% for pooled draws. The pooled estimates share a finite underlying simulation pool and are not independent calibration on new astronomical observations. A planning target of roughly 200–250 independent galaxies is conditional on the adopted noise, stellar-mass prior, sample characteristics and 0.20 dex alternative. No physical discovery is claimed.
 
 ## Data provenance
 - SPARC and early-type galaxy mass models: https://astroweb.case.edu/SPARC/
