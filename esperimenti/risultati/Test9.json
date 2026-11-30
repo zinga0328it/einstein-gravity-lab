@@ -1,0 +1,22 @@
+[
+  {
+    "dataset": "Fig-4-C1_RAR-GAMA-isolated",
+    "punti": 15,
+    "Newton": 6.5137083036564105,
+    "MOND": 1.214027921124268,
+    "Verlinde": 1.2329805587616876,
+    "MOND_pubblicato": 0.8,
+    "Differenza": 0.4140279211242679,
+    "Test_sintetico": "OK"
+  },
+  {
+    "dataset": "Fig-4-5-C1_RAR-KiDS-isolated",
+    "punti": 15,
+    "Newton": 110.59099564552356,
+    "MOND": 7.72786820270994,
+    "Verlinde": 8.421397363500136,
+    "MOND_pubblicato": 4.6,
+    "Differenza": 3.1278682027099407,
+    "Test_sintetico": "OK"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "dataset": "Fig-4-C1_RAR-GAMA-isolated",
+  "sha256": "73adc2d4e848fa0a6a43187f7b5447e749b92eaec4a795b9902b0beaf8a78733",
+  "h70": 1.0,
+  "punti": 15,
+  "a0": 1.2e-10,
+  "chi2_Newton": 97.70562455484615,
+  "chi2_RAR": 18.21041881686402,
+  "chi2_modello_A": 16.97889945787881,
+  "A": 1.1345128083264229,
+  "errore_statistico_A": 0.1212112746595272,
+  "scostamento_sigma": 1.1097384191714723,
+  "scarto_errori_covarianza": 3.343006928724357e-05
+}
